@@ -1,5 +1,19 @@
 Welcome to the cqparts wiki!
 
+----
+
+> `=========== UNDER CONSTRUCTION ===========`
+>
+> As I write this, the `qcparts` is purely a concept.
+>
+> `cadquery` may have fundamental changes to it's API which will define how this library is designed... therefore design of this library may be done in parallel with `cadquery` updates.
+>
+> so long story short:
+> - _under development_, and
+> - _watch this space_
+
+----
+
 # What is `cqparts`
 
 `cqparts` is a library of parametric models for [cadquery](https://github.com/dcowden/cadquery).
